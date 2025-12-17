@@ -1,0 +1,10 @@
+<h1>Главная страница</h1>
+
+{% for t in tasks %}
+    {{ t.task_text }} ------- {{ t.date_created.date() }} <br>
+{% endfor %}
+
+<form action="/" method="POST">
+    <input name="pupupu" type="text" placeholder="Введите заметку...">
+    <button>Добавить</button>
+</form>
